@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+
+# IDEs
+.idea/
+.vscode/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+
+# Dataset (download from UCI, see README)
+notebooks/data/*
+!notebooks/data/.gitkeep
+notebooks/figures/
